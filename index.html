@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102d55">
+<title>HEM | Heavenbound Evangelical Ministries</title>
+<style>
+:root{--navy:#102d55;--blue:#1d4e89;--gold:#f4d58d;--ink:#172337;--muted:#64748b;--paper:#f5f8fc;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:linear-gradient(135deg,#102d55,#1d4e89);color:white;padding:22px max(20px,calc((100% - 1100px)/2));}
+.brand{display:flex;align-items:center;gap:12px}.cross{font-size:38px;color:var(--gold)}.brand h1{margin:0;font-size:24px;letter-spacing:1px}.brand p{margin:4px 0 0;font-size:11px;letter-spacing:1.5px;color:#dce8f8}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}nav button,.btn{border:0;border-radius:10px;padding:11px 15px;background:#ffffff1c;color:white;font-weight:700;cursor:pointer}nav button.active,nav button:hover{background:var(--gold);color:var(--navy)}
+main{max-width:1100px;margin:25px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#102d55,#28629b);color:white;border-radius:22px;padding:36px 28px;position:relative;overflow:hidden}.hero:after{content:"✝";position:absolute;right:35px;top:0;font-size:160px;color:#ffffff12}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:12px}.hero h2{font-size:clamp(30px,5vw,48px);margin:12px 0}.hero p{max-width:570px;line-height:1.6;color:#e5edf8}.gold{color:var(--gold)}.btn{display:inline-block;background:var(--gold);color:var(--navy);text-decoration:none;margin:8px 6px 0 0}.btn.secondary{background:#e8eef7;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:20px 0}.card{background:white;border:1px solid #e2e8f0;border-radius:16px;padding:20px;box-shadow:0 4px 18px #102d550a}.card h3{margin:0 0 9px;color:var(--navy)}.card p{color:var(--muted);line-height:1.5;margin:0 0 12px}.icon{font-size:26px;margin-bottom:12px}.section{display:none}.section.active{display:block}.section-title{color:var(--navy);font-size:28px;margin:10px 0 18px}
+label{display:block;font-weight:700;margin:14px 0 6px}input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:white}textarea{min-height:130px;resize:vertical}.check{display:flex;align-items:center;gap:9px;font-weight:400}.check input{width:auto}.form-button{background:var(--navy);color:white;border:0;border-radius:10px;padding:13px 18px;font-weight:bold;cursor:pointer;margin-top:14px}.notice{background:#fff7e5;border:1px solid #f1d69b;padding:13px;border-radius:10px;color:#604b1d;line-height:1.5}.service{font-size:36px;color:var(--blue);font-weight:bold}.leader{background:var(--navy);color:white;text-align:center}.leader strong{display:block;color:var(--gold);font-size:12px;letter-spacing:1.5px;margin-bottom:10px}.leader h3{color:white;font-size:22px}
+footer{margin-top:40px;background:#0b2140;color:#dce8f8;padding:25px;text-align:center;font-size:13px;line-height:1.7}
+.small{font-size:12px;color:var(--muted)}.owner-box{max-width:560px;margin:auto}.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.admin-tile{background:#f3f6fb;border-radius:12px;padding:16px}.admin-tile b{display:block;color:var(--navy);margin-bottom:6px}
+@media(max-width:600px){header{padding:18px}.hero{padding:27px 20px}.hero:after{right:8px;font-size:110px}nav button{flex:1 1 28%;padding:10px 7px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="cross">✝</div><div><h1>HEM</h1><p>HEAVENBOUND EVANGELICAL MINISTRIES</p></div></div>
+  <nav aria-label="Main navigation">
+    <button class="active" data-page="home">Home</button><button data-page="prayer">Prayer</button><button data-page="live">Live</button><button data-page="events">Events</button><button data-page="location">Location</button><button data-page="give">Give</button><button data-page="leadership">Leadership</button><button data-page="connect">Connect</button><button data-page="owner">Owner</button>
+  </nav>
+</header>
+<main>
+<section id="home" class="section active">
+  <div class="hero"><div class="eyebrow">WELCOME HOME</div><h2>Welcome to <span class="gold">Heavenbound!</span></h2><p>A family of faith, worship, love and fellowship. Growing in Christ. Serving with purpose.</p><a class="btn" href="#" data-go="prayer">Send a Prayer Request</a><a class="btn secondary" href="#" data-go="live">Watch Live</a></div>
+  <div class="grid">
+    <div class="card"><div class="icon">⛪</div><h3>Sunday Worship</h3><div class="service">11:30 AM</div><p>Join us every Sunday for worship and fellowship.</p></div>
+    <div class="card"><div class="icon">🙏</div><h3>Prayer Requests</h3><p>Share a request with the HEM prayer team.</p><a href="#" class="btn" data-go="prayer">Request Prayer</a></div>
+    <div class="card"><div class="icon">📍</div><h3>Find Our Church</h3><p>Get the address and directions to our church.</p><a href="#" class="btn" data-go="location">View Location</a></div>
+  </div>
+</section>
+<section id="prayer" class="section">
+  <h2 class="section-title">How can we pray for you?</h2><div class="card">
+  <p>Share your prayer request with Heavenbound Evangelical Ministries.</p>
+  <form id="prayerForm">
+    <label class="check"><input type="checkbox" id="anonymous" checked> Submit anonymously</label>
+    <div id="nameWrap" style="display:none"><label for="prayerName">Your name (optional)</label><input id="prayerName" autocomplete="name"></div>
+    <label for="prayerText">Prayer request</label><textarea id="prayerText" required placeholder="Write your prayer request here..."></textarea>
+    <button class="form-button" type="submit">Prepare Email</button>
+  </form>
+  <p class="notice" style="margin-top:16px">Email delivery is not connected yet. This starter version opens your email app with the request addressed to heavenboundevangelicals@gmail.com. It does not silently send or store prayer requests. Connect a secure email service before publishing for automatic delivery.</p>
+  <p id="prayerFeedback" role="status"></p>
+  </div>
+</section>
+<section id="live" class="section"><h2 class="section-title">Watch & Follow HEM</h2><div class="card"><h3>TikTok Live</h3><p>Join Virtuous Woman Rev Dixon for live ministry, worship and encouragement.</p><a class="btn" target="_blank" rel="noopener" href="https://www.tiktok.com/@virtuouswomanrevdixon0/live?enter_from_merge=homepage_hot&amp;enter_method=video_head&amp;entrance_detail=homepage_hot_live_head&amp;from_play_mode=one_column&amp;is_highlight=0&amp;is_landscape=0&amp;video_id=7711039303522061575">Watch TikTok Live</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.tiktok.com/@virtuouswomanrevdixon0">Follow TikTok</a></div></section>
+<section id="events" class="section"><h2 class="section-title">Church Events & Schedule</h2><div class="grid"><div class="card"><h3>Sunday Worship Service</h3><div class="service">11:30 AM</div><p>Every Sunday.</p></div><div class="card"><h3>Church Announcements</h3><p>Special services, revivals, prayer meetings and ministry updates will appear here when added by the church.</p></div></div></section>
+<section id="location" class="section"><h2 class="section-title">Find Our Church</h2><div class="card"><h3>Heavenbound Evangelical Ministries</h3><p>2-46 Chief William C Forst Ln, Ewing Township, NJ 08628</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=2-46+Chief+William+C+Forst+Ln%2C+Ewing+Township%2C+NJ+08628">Get Directions</a><div style="margin-top:16px"><iframe title="Map to church" width="100%" height="300" style="border:0;border-radius:12px" loading="lazy" src="https://www.google.com/maps?q=2-46%20Chief%20William%20C%20Forst%20Ln%2C%20Ewing%20Township%2C%20NJ%2008628&amp;output=embed"></iframe></div></div></section>
+<section id="give" class="section"><h2 class="section-title">Support the Ministry</h2><div class="card"><p>Your generosity helps support church programs and ministry outreach.</p><h3>Cash App Giving</h3><div class="service">$heavenbound2009</div><button class="form-button" onclick="navigator.clipboard?.writeText('$heavenbound2009').then(()=>alert('Cash App tag copied')).catch(()=>alert('Cash App tag: $heavenbound2009'))">Copy Cash App Tag</button><p class="small">This button copies the church Cash App tag. It does not process a payment.</p></div></section>
+<section id="leadership" class="section"><h2 class="section-title">Our Leadership</h2><div class="grid"><div class="card leader"><strong>SENIOR PASTOR</strong><h3>Bishop Bernard Dixon</h3><p style="color:#dce8f8">Heavenbound Evangelical Ministries</p></div><div class="card leader"><strong>CO-PASTOR</strong><h3>Rev. Shaneka Dixon</h3><p style="color:#dce8f8">Heavenbound Evangelical Ministries</p></div></div></section>
+<section id="connect" class="section"><h2 class="section-title">Stay Connected</h2><div class="grid"><div class="card"><div class="icon">📘</div><h3>Facebook</h3><p>Heavenbound Evangelical Ministries</p><a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/heavenboundevangelical">Visit Facebook Page</a></div><div class="card"><div class="icon">♪</div><h3>TikTok</h3><p>@virtuouswomanrevdixon0</p><a class="btn" target="_blank" rel="noopener" href="https://www.tiktok.com/@virtuouswomanrevdixon0">Follow on TikTok</a></div></div></section>
+<section id="owner" class="section"><h2 class="section-title">HEM Owner Panel</h2><div class="card owner-box"><h3>Owner access</h3><p>The planned owner account is <b>heavenboundevangelicals@gmail.com</b>.</p><div class="notice">Owner login is not activated in this downloadable starter. An email address alone is not secure authentication. Before launch, connect a real authentication provider and restrict owner permissions to the verified owner account.</div><h3 style="margin-top:22px">Planned owner tools</h3><div class="admin-grid"><div class="admin-tile"><b>📢 Announcements</b><span class="small">Publish church news</span></div><div class="admin-tile"><b>📅 Events</b><span class="small">Update service dates</span></div><div class="admin-tile"><b>🎥 Sermons</b><span class="small">Add sermon links</span></div><div class="admin-tile"><b>🙏 Prayer inbox</b><span class="small">Review requests securely</span></div><div class="admin-tile"><b>🖼️ Flyers & photos</b><span class="small">Upload ministry media</span></div><div class="admin-tile"><b>⚙️ App settings</b><span class="small">Manage church details</span></div></div></div></section>
+</main>
+<footer><b>HEAVENBOUND EVANGELICAL MINISTRIES</b><br>Growing in faith. Walking in purpose. Living for Christ.<br>Sunday Worship · 11:30 AM<br><span class="small" style="color:#b8c7da">© HEM Church App starter project</span></footer>
+<script>
+const pages=[...document.querySelectorAll('.section')], nav=[...document.querySelectorAll('nav button')];
+function showPage(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));nav.forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+nav.forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.go)}));
+const anon=document.getElementById('anonymous');
+anon.addEventListener('change',()=>{document.getElementById('nameWrap').style.display=anon.checked?'none':'block'});
+document.getElementById('prayerForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const request=document.getElementById('prayerText').value.trim();
+ const name=anon.checked?'Anonymous':(document.getElementById('prayerName').value.trim()||'Name not provided');
+ if(!request)return;
+ const subject=encodeURIComponent('HEM Prayer Request');
+ const body=encodeURIComponent('Prayer request for Heavenbound Evangelical Ministries\n\nSubmitted by: '+name+'\n\nRequest:\n'+request+'\n\nPlease handle this request confidentially.');
+ document.getElementById('prayerFeedback').textContent='Opening your email app. Review the message and press Send to deliver it.';
+ window.location.href='mailto:heavenboundevangelicals@gmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body>
+</html>
